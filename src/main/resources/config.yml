@@ -1,0 +1,25 @@
+# Server-wide language (ru, uk, en). Apply changes with /exist reload.
+language: ru
+
+# Durations are in seconds unless marked as ticks. Changes apply to new timers.
+place: 180
+break: 300
+sign: 600
+write: 60
+guess: 300
+actionbar: true
+light:
+  enabled: true
+  min: 60
+  max: 600
+  radius: 3
+  count: 3
+  # 20 ticks equal one second at normal server speed.
+  min-ticks: 6
+  max-ticks: 16
+shadow:
+  enabled: true
+  min: 240
+  max: 480
+  radius: 20
+  ticks: 10

@@ -1,0 +1,17 @@
+name: IExist
+version: '1.1.1'
+main: exist.IExist
+api-version: '1.21.11'
+description: Prove you exist by leaving clues for other players.
+commands:
+  exist:
+    description: Manage hidden players or check your cooldowns
+  guess:
+    description: Guess a hidden player's username to bring them back
+  whisperghost:
+    aliases: [gmsg]
+    description: Send a private message to the hidden player in your crosshairs
+permissions:
+  iexist.admin:
+    default: op
+    description: Manage hidden players and reload settings
